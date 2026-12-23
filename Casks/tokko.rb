@@ -1,6 +1,6 @@
 cask "tokko" do
-  version "0.4.0"
-  sha256 "e8b9e6c0a07e14f7a1b88562f92e92732ebf98460b087dede6b1b16a29836a3f"
+  version "0.5.0"
+  sha256 "ccff35d7114dcb6f1b93b5f9b997a6391a7539ce652d5329bbc5999963a5bebe"
 
   url "https://github.com/felipevlourenco/tokko/releases/download/v#{version}/Tokko-#{version}.zip"
   name "Tokko"
